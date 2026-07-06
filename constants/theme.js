@@ -1,0 +1,47 @@
+export const lightTheme = {
+  colors: {
+    primary: '#1E3A8A',
+    primaryContainer: '#EFF6FF',
+    secondary: '#0F766E',
+    secondaryContainer: '#ECFDF5',
+    background: '#F8FAFC',
+    surface: '#FFFFFF',
+    surfaceVariant: '#F1F5F9',
+    error: '#DC2626',
+    onPrimary: '#FFFFFF',
+    onSurface: '#0F172A',
+    onSurfaceVariant: '#64748B',
+    outline: '#E2E8F0',
+    success: '#059669',
+    warning: '#D97706',
+    accent: '#6366F1',
+    elevation: {
+      level0: '#FFFFFF',
+      level1: '#FFFFFF',
+      level2: '#FFFFFF',
+      level3: '#FFFFFF',
+      level4: '#FFFFFF',
+      level5: '#FFFFFF',
+    },
+  },
+};
+
+export const darkTheme = {
+  colors: {
+    primary: '#93C5FD',
+    primaryContainer: '#1E3A8A',
+    secondary: '#5EEAD4',
+    secondaryContainer: '#134E4A',
+    background: '#0F172A',
+    surface: '#1E293B',
+    surfaceVariant: '#334155',
+    error: '#F87171',
+    onPrimary: '#0F172A',
+    onSurface: '#F8FAFC',
+    onSurfaceVariant: '#94A3B8',
+    outline: '#475569',
+    success: '#34D399',
+    warning: '#FBBF24',
+    accent: '#A5B4FC',
+  },
+};
