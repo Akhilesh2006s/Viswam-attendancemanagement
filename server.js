@@ -44,6 +44,16 @@ app.use('/api', apiLimiter);
 app.use('/uploads', express.static(path.join(__dirname, process.env.UPLOAD_DIR || 'uploads')));
 
 // --- Routes ---
+app.get('/', (req, res) => {
+  res.json({
+    success: true,
+    name: 'AF-ATTENDANCE API',
+    message: 'Backend is running',
+    health: '/health',
+    api: '/api',
+  });
+});
+
 app.get('/health', (req, res) => res.json({ status: 'ok', timestamp: new Date().toISOString() }));
 
 app.use('/api/auth', authRoutes);
