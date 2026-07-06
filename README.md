@@ -64,10 +64,3 @@ Selfies are stored under `uploads/attendance` and served at
 `/uploads/attendance/<filename>`. `middleware/upload.js` isolates all
 storage logic — swap in S3/Cloudinary later by changing only that file
 and setting `STORAGE_DRIVER` in `.env`.
-
-## Not yet built here
-
-This response covers the backend only. The Expo/React Native app
-(check-in screen with camera + GPS, admin dashboard UI, etc.) is the
-natural next step — say the word and I'll scaffold it against these
-exact API routes.
