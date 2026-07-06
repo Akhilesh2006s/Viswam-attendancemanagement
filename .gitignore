@@ -1,0 +1,8 @@
+node_modules/
+.env
+uploads/
+dist/
+dist-test/
+.expo/
+*.log
+.DS_Store
